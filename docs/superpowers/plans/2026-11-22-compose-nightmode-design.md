@@ -8,11 +8,11 @@
 
 **Tech Stack:** Kotlin, Compose BOM 2024.12.01, Material3, material-icons (Rounded), lottie-compose 6.6.2, coil-compose 2.7.0 (thumbnails), AGP 9.2.1 with `org.jetbrains.kotlin.plugin.compose` 2.1.0. These are the same versions as Nightmode.
 
-**Spec:** The user's decisions in this session (2026-11-22). Reference implementation, **read-only**: `C:\Users\madha\AndroidStudioProjects\Nightmode` (files `ui/Theme.kt`, `ui/Components.kt`, `ui/Glass.kt`, `Performance.kt`, `ui/SettingsShared.kt` `GoProBadge`, `ui/App.kt`/`HomeScreen.kt` `BottomNav`, `ui/ProScreen.kt`).
+**Spec:** The user's decisions in this session (2026-11-22). Reference implementation, **read-only**: `C:\Users\admin\AndroidStudioProjects\Nightmode` (files `ui/Theme.kt`, `ui/Components.kt`, `ui/Glass.kt`, `Performance.kt`, `ui/SettingsShared.kt` `GoProBadge`, `ui/App.kt`/`HomeScreen.kt` `BottomNav`, `ui/ProScreen.kt`).
 
 ## Global Constraints
 
-- NEVER edit, create or delete anything under `C:\Users\madha\AndroidStudioProjects\Nightmode`. Reading and copying content *out* of it is fine.
+- NEVER edit, create or delete anything under `C:\Users\admin\AndroidStudioProjects\Nightmode`. Reading and copying content *out* of it is fine.
 - Never run an emulator. Verify by building, then install on the phone: `adb -s e5299fb3 install -r app/build/outputs/apk/debug/app-debug.apk`.
 - Build: `export JAVA_HOME="C:/Program Files/Android/Android Studio/jbr"; ./gradlew :app:assembleDebug --console=plain`.
 - Colors: copy Nightmode's `DarkNm`/`LightNm` values exactly (accent `#4493F8` dark / `#2A85FF` light). Use no Color literals or raw dp in screens; read everything from `Df.c`, `Spacing`, `Radius`.

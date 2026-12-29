@@ -12,7 +12,7 @@ export JAVA_HOME="C:/Program Files/Android/Android Studio/jbr"
 ./gradlew :app:assembleDebug --console=plain                                       # full debug APK
 ```
 
-Single-module app (`:app`), SDK at `C:/Users/madha/AppData/Local/Android/Sdk` (see local.properties).
+Single-module app (`:app`), SDK at `C:/Users/admin/AppData/Local/Android/Sdk` (see local.properties).
 
 Run tests (only default scaffolding exists today — no real unit/instrumented tests yet):
 
