@@ -193,7 +193,7 @@ class SharedSelectionViewModel(
         val doomedIds = doomed.mapTo(HashSet()) { it.id }
         // Results can be stale: if every unmarked copy of a group was already deleted
         // outside the app, spare the best marked copy so one real file always survives.
-        // ponytail: File.exists() on the main thread, only for unmarked copies of marked groups.
+        // File.exists() on the main thread, only for unmarked copies of marked groups.
         val spared = HashSet<Long>()
         for (g in result.groups) {
             val marked = g.files.filter { it.id in doomedIds }

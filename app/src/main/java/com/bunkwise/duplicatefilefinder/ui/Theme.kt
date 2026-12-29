@@ -253,7 +253,7 @@ fun DfTheme(content: @Composable () -> Unit) {
     }
     // Layouts broke on phones with a big "Display size" or font size: draw at the phone's stock
     // density whatever Display size says, and let font size grow only a little.
-    // ponytail: ignores Display size entirely; relax the cap if users ask for bigger text.
+    // ignores Display size entirely; relax the cap if users ask for bigger text.
     val sys = LocalDensity.current
     val density = androidx.compose.ui.unit.Density(
         density = android.util.DisplayMetrics.DENSITY_DEVICE_STABLE / 160f,

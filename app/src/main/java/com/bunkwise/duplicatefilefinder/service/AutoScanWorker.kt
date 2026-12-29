@@ -39,7 +39,7 @@ class AutoScanWorker(
         // can't start mid-run and then have its result overwritten by this one.
         controller.onStart(ScanMode.EXACT)
         var finished = false
-        // ponytail: no setForeground(), so WorkManager's ~10 min cap can cut very large
+        // no setForeground(), so WorkManager's ~10 min cap can cut very large
         // libraries short; promote to a foreground worker if users report that.
         try {
             return when (val outcome = container.duplicateEngine.scan(request) { controller.onProgress(it) }) {
